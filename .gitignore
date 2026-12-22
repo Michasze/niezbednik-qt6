@@ -1,0 +1,14 @@
+/build*/
+/out/
+/.cache/
+/.qmlls.ini
+/compile_commands.json
+__pycache__/
+*.pyc
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+*~
+MACOS.md

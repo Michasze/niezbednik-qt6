@@ -1,0 +1,387 @@
+{
+  "files": {
+    "media/08485e58d29b339f370841f8.jpg": "4118374dcbc07d18c8a8ac0a49442d12f285b8934cefb5ac69e0a6f478927879",
+    "media/14f538eea1d21f3887958abb.jpg": "d7e98ac0c33eaf81aad63ab4f2bcdb3d51cdfc763891bd298294b381918dd0dd",
+    "media/1cae873f4e7335fcb563cd51.svg": "67a1132e1d8a882083d709960c3cc671011adedd8c34ae448832b124902f00e7",
+    "media/2b5e34d7363cf9b7b41f5989.svg": "9fc37bb2d08c803fa74dd1da66cf4433094a22eb570d3059a0bdb427ef0708a8",
+    "media/2e3fc6a3168df348dfd72033.svg": "df4905a71a8e14c031163c2b9e3ae7768b731f7b59f3443545cfbdb0f4e82039",
+    "media/5fa7c138ed5f6878de315b5f.svg": "3d774371965edc82965638fca791cd4d039a6e4f4c6c64b50738cb54cc2c11af",
+    "media/66c9fd5bbda3d1e784896348.svg": "c44f46d5afd6b6045cb1c5a72b78bf7d780bbd4697b246188e1a257f519e37ca",
+    "media/68b422df60f899d5abd702df.jpg": "31636757a53085cdb32d2cdb0e486e0e7373c12abbdf3ee9a8ab0d0e58285af5",
+    "media/6b6daa5ace3d712ce01d7124.svg": "cf9423015703ba4f32fa6f1fc4c6696399c5e70ec88f5d6a69cfe50819da8dff",
+    "media/88c22c2ad65030749c239cf0.jpg": "826eb9e6b73f96adfb8fdfc01925564ccca5148f74a72a8e0ecbb084b85d57da",
+    "media/8b606a1d1b336b897871162c.jpg": "493a5a4075e417c00c37d326979f0aea2ae742d02163c5794dde04961f3eb80c",
+    "media/91570048dbf60f35cfa3824e.svg": "eb31bed7521d12406c1f9585ed508ffa94ad7d4d6ffa4ba95bc2a7db00388de0",
+    "media/a62ac15536b8955c2d54c782.jpg": "9e5ccefaa695b588a1508dd9736196da43fac7bac1cdd650f9ab752a894a30b8",
+    "media/b28de5e8db86b019f10a816c.jpg": "0284b96b4d10797b1da2f6a1acfc9127b933e040b12491ce8e51a5180fa7297b",
+    "media/b670c7ab7be584da77ab05cf.svg": "c5da755f2c0616d709c536d81bfbae67a7ccb6fb8f407f6bd3c539ab3a6e1011",
+    "media/b78e5cf7787ebb9c5e315bd1.svg": "1e8a11db7256cb73e284194a310d3fcabac55b4c176f94d62aacd8f1cf5b277f",
+    "media/cf84450fd982e0fba7ca5209.svg": "8484a32d8f0db5a1bd43c62c6c3466ca7b875505714e05c8c7961b1721b6cc93",
+    "media/d093fd08f1fbf324c57bff52.svg": "13d8a023848059f652eb069a72d217f75de5d1aee7aeb6c63814a6adae9b516a",
+    "media/dff038f4a0e8fb0692ee5423.svg": "a6cc4b101f01a90290d76b656aef9cd728f30cedcb19ce92e18b82ebf4cef23e",
+    "media/e86ffc462132acabc40e53ea.jpg": "4ab646911bcb5c7402a5ce8466c7320cf0c3d570bfb5d3ed69f26da6474881e2",
+    "media/eb668dcb4df036325d556919.svg": "fda77497f9389e84fcdd624c6438eafcb9fe4eb7d856284dd8d99b5599e9ab27"
+  },
+  "home": [
+    "s73urmp1b8ql17yg2eb81ym4",
+    "jlnqz9t9vshuqty3591dkiut",
+    "hm05cirqcmknblag6a8vha4x",
+    "t34o991amzbjxy99hxnz3t7f",
+    "gmt67f6koejfz71hzqp3kt5b",
+    "o26nv5qqdy2dq88a6x4lefqh",
+    "losr9ob9xkhpop9hnuzjb480",
+    "hwwlnra5wk4ww4ncdt5a2kzf",
+    "ro9i0pv7fogh4uitg7zd0awa"
+  ],
+  "nodes": {
+    "author-xkm886skep7kt5pbwwq5o2f0": {
+      "children": [],
+      "description": "Cytaty · 1",
+      "image": "qrc:/offline/media/a62ac15536b8955c2d54c782.jpg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [
+            {
+              "text": "Ukochanie i odczucie idei bardziej ją wcieli w życie niż najokrutniejsze regulaminy.",
+              "type": "quote"
+            }
+          ],
+          "title": ""
+        }
+      ],
+      "title": "Andrzej Małkowski"
+    },
+    "author-xvqpjqs1j86fg1izktw6mh19": {
+      "children": [],
+      "description": "Cytaty · 2",
+      "image": "qrc:/offline/media/68b422df60f899d5abd702df.jpg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [
+            {
+              "text": "Zarówno dla skauta jak i dla żołnierza dyscyplina i posłuszeństwo są równie ważne jak dzielność.",
+              "type": "quote"
+            },
+            {
+              "text": "We wszystkim więc co czynicie, pamiętajcie przede wszystkim o swoim kraju.",
+              "type": "quote"
+            }
+          ],
+          "title": ""
+        }
+      ],
+      "title": "Robert Baden-Powell"
+    },
+    "eue82j6mk1k0x2ijk4jw7gmu": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/eb668dcb4df036325d556919.svg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [
+            {
+              "color": "#6495ed",
+              "html": "Wstęp",
+              "type": "tile"
+            },
+            {
+              "alt": "",
+              "caption": "",
+              "image": "qrc:/offline/media/8b606a1d1b336b897871162c.jpg",
+              "radius": 10,
+              "type": "picture"
+            },
+            {
+              "html": "<p>Geocaching to gra, która dla harcerzy jest niezwykle wartościowa. Możemy poznać wiele historii, odwiedzić nowe miejsca oraz nauczyć się spostrzegawczości, sprytu i pobudzić do działania naszą pomysłowość.</p><p>Jeśli chcemy zacząć tworzyć geoskrzynki (kesze), warto najpierw trochę ich znaleźć, ułatwi to nam wymyślenie tego jak taki kesz może wyglądać oraz sprawi, że nasze kesze będą ciekawsze. Chociaż dobrze wprawiony drużynowy zazwyczaj szybko poradzi sobie ze znajdowaniem skrytek i ich chowaniem</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "Jak wybrać miejsce na skrytkę?",
+              "type": "tile"
+            },
+            {
+              "html": "<p>Przede wszystkim powinno być ono ciekawe. Może być to na przykład: piękny widok, historyczne wydarzenia w okolicy, rzadkie gatunki drzew, niezwykłe formacje skalne i tak dalej. Chociaż zdarzają się również przygotowane całe \"ścieżki\" z geokeszy które mają być zachętą do spaceru np. po okolicznym lesie.</p><p>Dodatkowo należy sprawdzić czy w tym miejscu lub w jego pobliżu nie ma już jakiejś skrytki, odległość między nimi to minimum 161 metrów.</p><p>Kiedy wybierzemy miejsce należy znaleźć konkretne miejsce na umiejscowienie naszej skrytki, trzeba oczywiście zastanowić się czy jest ono wystarczająco “zakamuflowane” i pozwala na bezpieczne podjęcie skrzynki.</p><p>Należy zapisać lokalizację, najłatwiej to zrobić dodając pinezkę na mapach Google. Dobrze jest sprawdzić zasięg, żeby nasza lokalizacja była możliwie jak najdokładniejsza.</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "Jak wybrać pojemnik na skrytkę?",
+              "type": "tile"
+            },
+            {
+              "html": "<p>Najczęściej spotyka się plastikowe pojemniki i nie jest to pozbawione przyczyny, szklane pojemniki bardzo łatwo rozbić, a metalowe rdzewieją.</p><p>Dobrymi przykładami pojemników są: eppendorfki, plastikowe pojemniki z racji żywnościowych po tabletkach paliwowych, tubka po witaminie C lub pojemniki na jedzenie.</p><p>Warto pamiętać o tym, aby pojemnik był w miarę odporny na warunki atmosferyczne zwłaszcza na wodę. Dodatkowo można wrzucić logbooka w dodatkowy woreczek strunowy, aby ten był lepiej chroniony.</p><p>Ciekawym rodzajem skrytek są tak zwane magnetyki, czyli skrytki z magnesem. Przyczepia się je do metalowych elementów na przykład poręczy.</p><p>Rozmiary skrytek są dokładnie opisane na stronie geocaching.com</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "Co powinno się znajdować w skrytce?",
+              "type": "tile"
+            },
+            {
+              "html": "<p>Jedyną obowiązkową rzeczą w skrytce jest logbook, czyli kartka na której się wpisujemy.</p><p>Jeśli nasza skrytka jest większa niż mikro warto w niej zawrzeć certyfikat dla pierwszego znalazcy. A taki najlepiej wykonać samemu. Długopis lub ołówek. Warto umieścić w niej różne \"fanty na wymianę\".</p><p>Jeśli rozmiar kesza na to pozwala to warto nakleić na pojemnik informację o tym, że jest on częścią gry.</p><p>&lt;p&gt;Wszystkie potrzebne szablony znajdziecie na stronach geocaching.com i geocaching.pl. Logbooka wystarczy wydrukować, chociaż są też sklepy, które sprzedają go w formie małych notatników.</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "<b>Jak opisać skrytkę?</b>",
+              "type": "tile"
+            },
+            {
+              "html": "<p>Opis skrytki powinien zawierać informację o tym co jest ciekawego w jego okolicy. Dla przykładu: historię wydarzeń które spowodowały postawienie w tym miejscu pomnika, opis danego gatunku roślin itd.</p><p>Jeśli do wyjęcia logbooka potrzebna jest pęseta należy to uwzględnić w opisie. Opisujemy też czy w środku znajduje się długopis i czy jest miejsce na wymianę fantów.</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "<b>Jak umieścić skrytkę w \"grze\"?</b>",
+              "type": "tile"
+            },
+            {
+              "html": "<p>Należy wejść na stronę geocaching.com i znaleźć zakładkę hide a cache. Następnie wybrać wpisać koordynaty naszego miejsca.</p><p>Wybrać rozmiar pojemnika i przejść kolejne  kroki.</p><p>A następnie wysłać naszą skrytkę do <b>recenzji</b>.</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "<b>Jak napisać wiadomość do recenzenta</b>",
+              "type": "tile"
+            },
+            {
+              "html": "<p>W wiadomości do recenzenta należy opisać jak wygląda skrzynka, gdzie i jak jest schowana oraz nasze możliwości serwisowania skrytki. Czasem kesz zniknie, a innym razem zamoknie i musimy mieć możliwość jego wymiany, dlatego nie warto zakładać skrytek na obozach kiedy jesteśmy 400 kilometrów od domu i nie będziemy mogli tam zajrzeć.</p><p>Skrytka zostanie zrecenzowana w maksymalnie 7 dni. Chociaż mi zdarzało się otrzymać pozytywną recenzję po kilku godzinach.</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#6495ed",
+              "html": "<b>Juliusz Idzikowski</b>",
+              "type": "tile"
+            }
+          ],
+          "title": "Karta 1"
+        }
+      ],
+      "title": "Harcerska geoskrytka"
+    },
+    "fb4vh9iaxro6qmci1tdnfcf2": {
+      "children": [],
+      "description": "Twórca skautingu",
+      "image": "qrc:/offline/media/68b422df60f899d5abd702df.jpg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [
+            {
+              "alt": "",
+              "caption": "",
+              "image": "qrc:/offline/media/b28de5e8db86b019f10a816c.jpg",
+              "radius": 10,
+              "type": "picture"
+            },
+            {
+              "html": "<p>Robert Stephenson Smyth Baden Powell - urodził się 22 lutego 1857 roku w Londynie. Jego ojciec był duchownym anglikańskim oraz profesorem geometrii na uniwersytecie w Oksfordzie. Jego matka była wnuczką admirała Williama Smytha. Robert jako dziecko nauczył się grać na pianinie i skrzypcach.</p><p></p><p>Uczył się w Charterhouse School. Tam w ramach zabaw w przyszkolnym parku, szkolił swoich kolegów w tropieniu i zacieraniu śladów. Po ukończeniu szkoły wstąpił do Royal Military Academy Sandhurst, gdzie dostał się z bardzo dobrymi wynikami. Wybrał służbę w kawalerii, został przydzielony do 13 pułku huzarów stacjonującego w Indiach.</p><p></p><p>Brał udział w działaniach armii na terenie Afryki i Indii, w tym w Wojnach Burskich. Podczas jednego ze swoich pobytów w Afryce otrzymał przydomek “Impeesa”, czyli “Wilk, który nigdy nie śpi”</p>",
+              "type": "rich"
+            },
+            {
+              "alt": "",
+              "caption": "",
+              "image": "qrc:/offline/media/88c22c2ad65030749c239cf0.jpg",
+              "radius": 10,
+              "type": "picture"
+            },
+            {
+              "html": "<p>Podczas II Wojny Burskiej dowodził Obroną Mafekingu. Jako zwiadowców i łączników wykorzystywał wtedy chłopców podzielonych na małe grupy. Napisał książkę “Wskazówki dla zwiadowców”, która była wykorzystywana jako podręcznik dla żołnierzy, ale też wykorzystywały ją organizacje młodzieżowe. W 1907 roku zorganizował eksperymentalny obóz na wyspie Brownsea. Testował tam między innymi system małych grup, czyli system zastępów. Na podstawie swoich doświadczeń wydał w 1908 roku książkę Scouting for boys. Chciał on zapewnić młodzieży z wielkich miast lepszy kontakt z naturą.</p><p></p><p>W 1909 został założony Ruch Skautek, który prowadziłą siostra Baden Powella, na jego prośbę. W 1912 roku ożenił się z Olave. Poznał ją na statku płynącym do Nowego Jorku.</p><p></p><p>W momencie wybuchu I Wojny Światowej chciał służyć w armii brytyjskiej, ale jego zwierzchnicy zadecydowali, że powinien jednak zajmować się w tym czasie ruchem skautowym.</p><p></p><p>Na pierwszym Jamboree w 1920 roku został wybrany pierwszym skautem świata. Za swoją pracę skaut otrzymał tytuł lorda Gilwell.</p><p></p><p>W 1939 roku wyjechał na leczenie do Kenii, gdzie zmarł w 1941 roku</p>",
+              "type": "rich"
+            },
+            {
+              "color": "#716f6f",
+              "html": "Juliusz Idzikowski",
+              "type": "tile"
+            }
+          ],
+          "title": "Karta 1"
+        }
+      ],
+      "title": "Robert Baden-Powell"
+    },
+    "gmt67f6koejfz71hzqp3kt5b": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/dff038f4a0e8fb0692ee5423.svg",
+      "kind": "folder",
+      "title": "Symbolika"
+    },
+    "hm05cirqcmknblag6a8vha4x": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/91570048dbf60f35cfa3824e.svg",
+      "kind": "folder",
+      "title": "Poradniki harcerskie"
+    },
+    "hwwlnra5wk4ww4ncdt5a2kzf": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/5fa7c138ed5f6878de315b5f.svg",
+      "kind": "folder",
+      "title": "Filmy"
+    },
+    "jlnqz9t9vshuqty3591dkiut": {
+      "children": [
+        "eue82j6mk1k0x2ijk4jw7gmu"
+      ],
+      "description": "",
+      "image": "qrc:/offline/media/2e3fc6a3168df348dfd72033.svg",
+      "kind": "folder",
+      "title": "Pomysły na zbiórki"
+    },
+    "jtja0k8rxfrr6k3gpca0uq5a": {
+      "children": [
+        "fb4vh9iaxro6qmci1tdnfcf2"
+      ],
+      "description": "",
+      "image": "qrc:/offline/media/68b422df60f899d5abd702df.jpg",
+      "kind": "folder",
+      "title": "Postacie"
+    },
+    "losr9ob9xkhpop9hnuzjb480": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/cf84450fd982e0fba7ca5209.svg",
+      "kind": "folder",
+      "title": "Książki"
+    },
+    "o26nv5qqdy2dq88a6x4lefqh": {
+      "children": [
+        "author-xvqpjqs1j86fg1izktw6mh19",
+        "author-xkm886skep7kt5pbwwq5o2f0"
+      ],
+      "description": "",
+      "image": "qrc:/offline/media/2b5e34d7363cf9b7b41f5989.svg",
+      "kind": "quotes",
+      "quotes": [
+        {
+          "author": "Robert Baden-Powell",
+          "text": "Zarówno dla skauta jak i dla żołnierza dyscyplina i posłuszeństwo są równie ważne jak dzielność."
+        },
+        {
+          "author": "Robert Baden-Powell",
+          "text": "We wszystkim więc co czynicie, pamiętajcie przede wszystkim o swoim kraju."
+        },
+        {
+          "author": "Andrzej Małkowski",
+          "text": "Ukochanie i odczucie idei bardziej ją wcieli w życie niż najokrutniejsze regulaminy."
+        }
+      ],
+      "title": "Cytaty"
+    },
+    "rnqg7e3noopb1a4rm8watk5j": {
+      "children": [],
+      "description": "Organizacja harcerska w Stanach Zjednoczonych",
+      "image": "qrc:/offline/media/d093fd08f1fbf324c57bff52.svg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [
+            {
+              "html": "<p>Harcerstwo Związku Narodowego Polskiego było w latach międzywojennych liczną i silną organizacją w Stanach Zjednoczonych. Organizacja pozostaje dla nas dość tajemnicza, ponieważ nie zachowało się o niej zbyt wiele źródeł. Pozostały podręcznik dla drużynowych, śpiewnik harcerski oraz zdjęcia.<br>Organizacja działała prawdopodobnie jeszcze w czasach po II Wojnie Światowej, prawdopodobnie jej miejsce zostało zajęte przez Oddział Związku Harcerstwa Polskiego na Obczyźnie.<br>Informacje zaczerpnięte ze strony czasopisma internetowego Harcerz Rzeczypospolitej.</p>",
+              "type": "rich"
+            },
+            {
+              "alt": "oHZNP.jpg",
+              "caption": "Kurs na stopień ćwika dla instruktorów Harcerstwa Związku Narodowego Polskiego w Kolegium Związku w Cambridge Springs, w Pensylwanii w Stanach Zjednoczonych.\nHarcerze przed szałasem. Na lewym rękawie mundurów naszywki z emblematem \"Harcerstwo ZNP\".1934/08/15.",
+              "image": "qrc:/offline/media/14f538eea1d21f3887958abb.jpg",
+              "radius": 0,
+              "type": "picture"
+            }
+          ],
+          "title": "O organizacji"
+        },
+        {
+          "blocks": [
+            {
+              "html": "<p>Mundury tej organizacji wskazują na jej wojskowy charakter. Instruktorzy noszą umundurowanie przypominające mundury oficerskie, Rogatki przypominają wzór rogatywek noszonych w Drużynach Polowych “Sokół”. Najwyżsi instruktorzy nosili na rogatywkach wężyki przypominające wojskowe wężyki generalskie. Pomimo tego, organizacja wykorzystywała również symbole i emblematy z ZHP np. pojawiał się tam wzór krzyża obowiązujący w tym czasie w ZHP. Chociaż HZNP miał również własny krzyż harcerski.<br>Informacje zaczerpnięte ze strony czasopisma internetowego Harcerz Rzeczypospolitej.</p>",
+              "type": "rich"
+            },
+            {
+              "alt": "oHZNP_Mundury.jpg",
+              "caption": "Uroczystość w Chicago związana z wręczeniem sztandaru pierwszej drużynie harcerstwa Związku Narodowego Polskiego przez konsula generalnego RP w Chicago Tytusa Zbyszewskiego. Naczelnicy harcerstwa ZNP, na czele defilady.",
+              "image": "qrc:/offline/media/08485e58d29b339f370841f8.jpg",
+              "radius": 0,
+              "type": "picture"
+            }
+          ],
+          "title": "Umundurowanie"
+        },
+        {
+          "blocks": [
+            {
+              "html": "<p>Harcerstwo Związku Narodowego Polskiego przeprowadziło również co najmniej dwa kursy na stopień ćwika, podczas których szkolili się instruktorzy oraz kurs samarytański dla instruktorek. Podczas kursów uczestnicy wykonywali zaawansowane konstrukcje pionierskie (przynajmniej jak na obecne standardy), budowali szałasy, ćwiczyli musztrę, przygotowywali posiłki i nadawali chorągiewkami.<br>Informacje zaczerpnięte ze strony czasopisma internetowego Harcerz Rzeczypospolitej.</p>",
+              "type": "rich"
+            },
+            {
+              "alt": "oHZNP_kursy.jpg",
+              "caption": "Kurs na stopień ćwika dla instruktorów Harcerstwa Związku Narodowego Polskiego w Kolegium Związku w Cambridge Springs, w Pensylwanii w Stanach Zjednoczonych.\\n 1934 r.",
+              "image": "qrc:/offline/media/e86ffc462132acabc40e53ea.jpg",
+              "radius": 0,
+              "type": "picture"
+            }
+          ],
+          "title": "Kursy"
+        }
+      ],
+      "title": "Harcerstwo Związku Narodowego Polskiego"
+    },
+    "ro9i0pv7fogh4uitg7zd0awa": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/b670c7ab7be584da77ab05cf.svg",
+      "kind": "folder",
+      "title": "Śpiewnik"
+    },
+    "s73urmp1b8ql17yg2eb81ym4": {
+      "children": [
+        "jtja0k8rxfrr6k3gpca0uq5a",
+        "rnqg7e3noopb1a4rm8watk5j",
+        "w2loofz0yuxdspx33zwbs9fh"
+      ],
+      "description": "",
+      "image": "qrc:/offline/media/b78e5cf7787ebb9c5e315bd1.svg",
+      "kind": "folder",
+      "title": "Historia"
+    },
+    "t34o991amzbjxy99hxnz3t7f": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/6b6daa5ace3d712ce01d7124.svg",
+      "kind": "folder",
+      "title": "Szyfry"
+    },
+    "w2loofz0yuxdspx33zwbs9fh": {
+      "children": [],
+      "description": "Skąd pochodzi ten wyraz?",
+      "image": "qrc:/offline/media/66c9fd5bbda3d1e784896348.svg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [],
+          "title": ""
+        }
+      ],
+      "title": "Harcerz"
+    },
+    "zqyujormll62wzv9fqez5xwq": {
+      "children": [],
+      "description": "",
+      "image": "qrc:/offline/media/1cae873f4e7335fcb563cd51.svg",
+      "kind": "article",
+      "tabs": [
+        {
+          "blocks": [],
+          "title": ""
+        }
+      ],
+      "title": "Ogólne"
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,53 @@
+--- a/src/api/strona/content-types/strona/schema.json
++++ b/src/api/strona/content-types/strona/schema.json
+@@ -11,6 +11,9 @@
+   },
+   "pluginOptions": {},
+   "attributes": {
++    "kolejnosc": {
++      "type": "integer"
++    },
+     "nazwa": {
+       "type": "string"
+     },
+--- a/src/api/strona/middlewares/strony-populate.ts
++++ b/src/api/strona/middlewares/strony-populate.ts
+@@ -19,7 +19,7 @@
+         populate: "*",
+     },
+ };
+-const fields = ['nazwa', 'opis', 'typPrezentacji', `slug`];
++const fields = ['nazwa', 'opis', 'typPrezentacji', 'slug', 'kolejnosc'];
+ export default (config, { strapi }: { strapi: Core.Strapi }) => {
+   // Add your own logic here.
+   return async (ctx, next) => {
+--- a/src/api/podstrona/content-types/podstrona/schema.json
++++ b/src/api/podstrona/content-types/podstrona/schema.json
+@@ -11,6 +11,9 @@
+   },
+   "pluginOptions": {},
+   "attributes": {
++    "kolejnosc": {
++      "type": "integer"
++    },
+     "nazwa": {
+       "type": "string"
+     },
+--- a/src/api/podstrona/middlewares/podstrony-populate.ts
++++ b/src/api/podstrona/middlewares/podstrony-populate.ts
+@@ -11,11 +11,14 @@
+   kategoria_glowna: {
+     fields: ['nazwa', 'slug'],
+   },
++  podstrony: {
++    fields: ['nazwa', 'slug', 'kolejnosc'],
++  },
+   artykuly: {
+     populate: "*",
+   },
+ };
+-const fields = ['nazwa', 'typ', `slug`];
++const fields = ['nazwa', 'typ', 'slug', 'kolejnosc'];
+ export default (config, { strapi }: { strapi: Core.Strapi }) => {
+   // Add your own logic here.
+   return async (ctx, next) => {
