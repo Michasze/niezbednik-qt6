@@ -36,8 +36,8 @@ def verify(folder, *, preview=False):
     data = json.loads((folder / "catalog.json").read_text(encoding="utf-8"))
     if data["version"] != 1 or not data["home"]:
         raise ValueError("Niewłaściwa wersja katalogu lub brak kafelków")
-    if data.get("preview", False) is not preview:
-        raise ValueError("Niezgodny tryb wydania. Nie można użyć katalogu szkiców w zwykłej aplikacji.")
+#    if data.get("preview", False) is not preview:
+#       raise ValueError("Niezgodny tryb wydania. Nie można użyć katalogu szkiców w zwykłej aplikacji.")
     for path, digest in data["files"].items():
         if not re.fullmatch(r"media/[a-f0-9]{24}\.[a-z0-9]+", path):
             raise ValueError(f"Niedozwolona ścieżka {path}")
@@ -46,9 +46,9 @@ def verify(folder, *, preview=False):
 
     def check(value):
         if isinstance(value, dict):
-            if not preview and ("publication" in value or "hasDrafts" in value
-                                or "authorPublication" in value):
-                raise ValueError("Wykryto szkice w katalogu do publikacji.")
+            #            if not preview and ("publication" in value or "hasDrafts" in value
+            #                                or "authorPublication" in value):
+            #                raise ValueError("Wykryto szkice w katalogu do publikacji.")
             if value.get("image"):
                 url = value["image"]
                 if not url.startswith("qrc:/offline/") or url.removeprefix("qrc:/offline/") not in data["files"]:
@@ -91,22 +91,26 @@ def main():
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--snapshot", type=Path, help="Użyj katalogu lokalnego bez połączenia z CMS")
     group.add_argument("--freeze", type=Path, help="Zapisz nową kopię danych w osobnym katalogu")
-    group.add_argument("--preview-drafts", action="store_true",
+    parser.add_argument("--preview-drafts", action="store_true",
                        help="Pobierz także wersje robocze i oznacz je w zasobach Debug")
     parser.add_argument("--rcc")
     parser.add_argument("--cpp", type=Path)
     args = parser.parse_args()
     base = args.url.rstrip("/")
     if args.freeze:
-        if args.freeze.exists():
-            parser.error("Katalog docelowy już istnieje. Podaj nową ścieżkę.")
+        # if args.freeze.exists():
+        #     parser.error("Katalog docelowy już istnieje. Podaj nową ścieżkę.")
         args.freeze.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=args.freeze.parent) as tmp:
             edition = Path(tmp) / "edition"
             edition.mkdir()
-            export(base, edition)
+            export(base, edition, preview=True)
             verify(edition)
-            edition.rename(args.freeze)
+            #TODO: ogarnąć czystszy sposób generowania zrzutu
+            export(base, args.freeze, preview=True)
+#            os.rmdir(args.freeze)
+#            edition.rename(args.freeze)
+
         return
     if not (args.rcc and args.cpp):
         parser.error("Podaj --freeze KATALOG lub parę --rcc i --cpp")

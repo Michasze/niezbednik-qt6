@@ -5,6 +5,7 @@ import QtQuick.Layouts
 
 ApplicationWindow {
     id: root
+    // var catalog pochodzi z main.cpp i jest jsonem pobranym z cms
     required property var catalog
     readonly property var activePage: stack.currentItem
     readonly property string currentTitle: activePage ? activePage.title : ""
@@ -14,7 +15,9 @@ ApplicationWindow {
                                                     : (activePage?.node?.publication ?? "")
     readonly property int reviewCount: catalog.nodes["_drafts"]?.children?.length ?? 0
     visible: true
+    // Ustaw inną nazwę dla wersji ze szkicami by uniknąć przypadkowej publikacji
     title: preview ? "Niezbędnik Harcerski · Podgląd szkiców" : "Niezbędnik Harcerski"
+    // TODO: Wywalić domyślne wymiary okna lub dostosować dla desktopu
     width: 430
     height: 800
     color: Theme.canvas

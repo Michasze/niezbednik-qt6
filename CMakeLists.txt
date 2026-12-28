@@ -4,13 +4,17 @@ project(Niezbednik VERSION 0.2.0 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+# Awaryjny build z pobranego jsona
 option(HPS_USE_SNAPSHOT "Use a local CMS edition without connecting to Strapi" OFF)
+# Skompiluj z podglądem nieopublikowanych artykułów
 option(HPS_PREVIEW_DRAFTS "Include unpublished Strapi content in Debug builds only" OFF)
 option(HPS_TESTS "Build desktop acceptance tests for the supplied edition" OFF)
 if(HPS_PREVIEW_DRAFTS)
+  # Nie da się podejrzeć draftów na snapshocie
     if(HPS_USE_SNAPSHOT)
         message(FATAL_ERROR "Podgląd szkiców wymaga pobrania treści ze Strapi. Ustaw HPS_USE_SNAPSHOT=OFF.")
     endif()
+    # Szkice tylko w trybie debug, kolejne zabezpieczenie przed przypadkową publikacją
     if(NOT CMAKE_CONFIGURATION_TYPES)
         if(NOT CMAKE_BUILD_TYPE)
             set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type" FORCE)
@@ -25,8 +29,11 @@ find_package(Qt6 6.9 REQUIRED COMPONENTS Quick QuickControls2 Svg)
 find_package(Python3 3.10 REQUIRED COMPONENTS Interpreter)
 qt_standard_project_setup(REQUIRES 6.9)
 
+# Adres backendu z treściami do apki
 set(HPS_CMS_URL "https://hpsgrupa.pl" CACHE STRING "Strapi origin")
+# Adres awaryjnego jsona
 set(HPS_SNAPSHOT_DIR "${PROJECT_SOURCE_DIR}/snapshot" CACHE PATH "Frozen edition")
+# Adres skryptu pythona do zrzucania assetów z CMSa
 set(exporter "${PROJECT_SOURCE_DIR}/tools/export.py")
 set(resources "${PROJECT_BINARY_DIR}/generated/$<CONFIG>/offline.cpp")
 set(edition_args --url "${HPS_CMS_URL}")
