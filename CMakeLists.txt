@@ -83,6 +83,10 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Darwin")
 endif()
 
 if(ANDROID)
+  #Wsparcie zewnętrznej biblioteki openssl
+    include("${PROJECT_SOURCE_DIR}/third_party/android_openssl/android_openssl.cmake")
+    add_android_openssl_libraries(niezbednik)
+  #Nazwa apki zależna od buildu
     set(app_label "Niezbędnik Harcerski")
     set(app_package "pl.hpsgrupa.niezbednik")
     if(HPS_PREVIEW_DRAFTS)

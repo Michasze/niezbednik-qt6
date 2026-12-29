@@ -3,8 +3,10 @@
     android:installLocation="auto"
     android:versionCode="-- %%INSERT_VERSION_CODE%% --"
     android:versionName="-- %%INSERT_VERSION_NAME%% --">
-    <!-- %%INSERT_FEATURES -->
-    <supports-screens
+  <!-- %%INSERT_FEATURES -->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <supports-screens
         android:anyDensity="true"
         android:largeScreens="true"
         android:normalScreens="true"
